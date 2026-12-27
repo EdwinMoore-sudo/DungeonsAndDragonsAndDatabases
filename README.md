@@ -13,5 +13,5 @@ This project was created during Fall 2026 as a semester-long group project for C
 Users can browse built-in D&D reference entries and step through them one at a time, or create, edit, and delete their own custom items, spells, and monsters. Guided multi-step forms preserve input across navigation, validate required fields, and immediately sync changes back to the detail views and local Room database.
 
 ## Features
-- Step-by-Step Creation Wizards
+- # Step-by-Step Creation Wizards
 
