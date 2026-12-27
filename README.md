@@ -59,8 +59,8 @@ Users can browse built-in D&D reference entries and step through them one at a t
   
 </table>
 
-<br clear="left"/>
 <div align="left">
+  
 - ### Detail Pager & Inline Editing
 
 <div align="center">
