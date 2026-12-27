@@ -18,7 +18,7 @@ Users can browse built-in D&D reference entries and step through them one at a t
 <br>
   <!-- <img width="306" height="544" alt="2b8afab7-7f5d-4417-ad81-35e103e55f23" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" align="left" hspace="40"/> --!>
 
-  Core Creation Flow: Stepping through the multi-step wizard to create a custom entry (such as the Bottomless Mug of Holding), saving to Room, and returning to the library with the bottom navigation highlight synced.
+<div align="center">
 <table>
   <tr>
     <td width="30"></td>
@@ -30,7 +30,7 @@ Users can browse built-in D&D reference entries and step through them one at a t
       <br>
       <h3>Create Custom Items</h3>
       <p>
-        Users can add new items through a guided 4-step wizard. Enter an item name, navigate seamlessly between steps, and save entries directly to your library.
+        Core Creation Flow: Stepping through the multi-step wizard to create a custom entry (such as the Bottomless Mug of Holding), saving to Room, and returning to the library with the bottom navigation highlight synced.
       </p>
     </td>
   </tr>
