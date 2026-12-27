@@ -33,6 +33,22 @@ Users can browse built-in D&D reference entries and step through them one at a t
       </p>
     </td>
   </tr>
+
+<tr>
+    <td width="30"></td>
+    <td width="320">
+      <img width="306" height="544" alt="Second Feature" src="https://github.com/user-attachments/assets/e8a186f3-ed7d-4ae7-9152-edf371300468" />
+    </td>
+    <td width="40"></td>
+    <td width="320" valign="top">
+      <br>
+      <h3>Second Feature Title</h3>
+      <p>
+        Add your description for the second screen here.
+      </p>
+    </td>
+  </tr>
+  
 </table>
 
 <br clear="left"/>
