@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Dungeons&amp;Dragons&amp;Databases</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="monsters">Monsters</string>
+    <string name="items">Items</string>
+    <string name="spells">Spells</string>
+
+    <string name="save">Save</string>
+</resources>
