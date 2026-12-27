@@ -16,9 +16,9 @@ Users can browse built-in D&D reference entries and step through them one at a t
 - ### Step-by-Step Creation Wizards
 
 <br>
-
+<div align="center">
   <img width="270" height="480" alt="2b8afab7-7f5d-4417-ad81-35e103e55f23" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" />
     <br>
     <em>Figure 1: Core Creation Flow: Stepping through the multi-step wizard to create a custom entry (such as the Bottomless Mug of Holding), saving to Room, and returning to the library with the bottom navigation highlight synced.</em>
-
+</div>
 <br>
