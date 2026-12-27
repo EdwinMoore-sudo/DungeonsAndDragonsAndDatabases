@@ -72,7 +72,7 @@ Users can browse built-in D&D reference entries and step through them one at a t
       <br>
       <h3>Core Creation Flow</h3>
       <p>
-        Stepping through the multi-step wizard to create a custom entry (such as the Bottomless Mug of Holding), saving to Room, returning to the library, and viewing entry after its creation.
+        Stepping through entries with Next/Prev and showing Edit/Delete actions restricted to custom homebrew records rather than built-in entries.
       </p>
     </td>
   </tr>
@@ -83,7 +83,7 @@ Users can browse built-in D&D reference entries and step through them one at a t
     </td>
     <td width="306" valign="top">
       <br>
-      <h3>Validation & Guardrails</h3>
+      <h3>Pager & Custom-Only Controls</h3>
       <p>
         Catching missing required names and prompting before saving blank optional fields with a themed Material 3 dialog before finishing the entry.
       </p>
