@@ -41,9 +41,9 @@ Users can browse built-in D&D reference entries and step through them one at a t
     <td width="40"></td>
     <td width="320" valign="top">
       <br>
-      <h3>Second Feature Title</h3>
+      <h3>Validation & Guardrails</h3>
       <p>
-        Add your description for the second screen here.
+        Catching missing required names and prompting before saving blank optional fields with a themed Material 3 dialog before finishing the entry.
       </p>
     </td>
   </tr>
