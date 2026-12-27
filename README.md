@@ -27,7 +27,7 @@ Users can browse built-in D&D reference entries and step through them one at a t
     <td width="40"></td>
     <td width="320" valign="top">
       <br>
-      <h3>Core Creation Flow</h3>
+      <h4>Core Creation Flow</h4>
       <p>
         Stepping through the multi-step wizard to create a custom entry (such as the Bottomless Mug of Holding), saving to Room, and returning to the library with the bottom navigation highlight synced.
       </p>
