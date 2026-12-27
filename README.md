@@ -2,9 +2,11 @@
 
 ## A local Android reference and homebrew manager for D&D items, spells, and monsters.
 
+<br>
 <div align="center">
 <img width="360" height="640" alt="6a976369-9a52-4e1f-bb52-2be7d4c47a22" src="https://github.com/user-attachments/assets/cd9981d6-a804-4244-8ce3-1fd74cdae2bc" />
 </div>
+<br>
 
 This project was created during Fall 2026 as a semester-long group project for CEN 4360 (Mobile Development), where I served as the project lead. At the start of the semester, our team conducted stakeholder interviews and put together a planning document to define our scope, then designed an ERD and business rules to guide development. While we weren't able to finish every feature in our original scope before the semester ended, I continued working on the app in the following weeks to complete those remaining goals.
 
