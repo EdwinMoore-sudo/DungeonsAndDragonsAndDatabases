@@ -16,10 +16,22 @@ Users can browse built-in D&D reference entries and step through them one at a t
 - ### Step-by-Step Creation Wizards
 
 <br>
-  <img width="306" height="544" alt="2b8afab7-7f5d-4417-ad81-35e103e55f23" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" align="left" hspace="40"/>
+  <!-- <img width="306" height="544" alt="2b8afab7-7f5d-4417-ad81-35e103e55f23" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" align="left" hspace="40"/>
 
   Core Creation Flow: Stepping through the multi-step wizard to create a custom entry (such as the Bottomless Mug of Holding), saving to Room, and returning to the library with the bottom navigation highlight synced.
-
+<table>
+  <tr>
+    <td width="420">
+      <img src="[path/to/your.gif](https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81)" width="400" alt="2b8afab7-7f5d-4417-ad81-35e103e55f23" />
+    </td>
+    <td width="40"></td>
+    <td width="300">
+      <strong>Feature Walkthrough</strong>
+      <br><br>
+      Using HTML table cells lets you set exact pixel widths for the GIF, an empty spacer column, and a condensed text block so nothing ever overlaps.
+    </td>
+  </tr>
+</table>
 
 <br clear="left"/>
 
