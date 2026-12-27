@@ -70,7 +70,7 @@ Users can browse built-in D&D reference entries and step through them one at a t
    </td>
     <td width="306" valign="top">
       <br>
-      <h3>Core Creation Flow</h3>
+      <h3>Pager & Custom-Only Controls</h3>
       <p>
         Stepping through entries with Next/Prev and showing Edit/Delete actions restricted to custom homebrew records rather than built-in entries.
       </p>
