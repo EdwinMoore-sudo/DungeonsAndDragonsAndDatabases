@@ -1,4 +1,3 @@
-<img width="720" height="1280" alt="123a409a-cbf4-4429-917e-6062791318fa" src="https://github.com/user-attachments/assets/491a5280-8334-4aaa-a6a3-f70f89004fc7" />
 # D&D&D - Encyclopedia Android App
 
 ## A local Android reference and homebrew manager for D&D items, spells, and monsters.
