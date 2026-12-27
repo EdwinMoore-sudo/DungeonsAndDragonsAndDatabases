@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="64dp"
+    android:viewportWidth="280"
+    android:viewportHeight="64">
+
+    <!-- Outer Periwinkle Border Layer -->
+    <path
+        android:fillColor="@color/palete1_clr1"
+        android:pathData="M16,0 L264,0 L280,16 L280,48 L264,64 L16,64 L0,48 L0,16 Z" />
+
+    <!-- Top/Left Inner Bevel Highlight (Lighter Crimson) -->
+    <path
+        android:fillColor="#6B1438"
+        android:pathData="M19,3 L261,3 L277,19 L273,21 L259,7 L21,7 L7,21 L7,43 L3,45 L3,19 Z" />
+
+    <!-- Bottom/Right Inner Bevel Shadow (Darker Crimson) -->
+    <path
+        android:fillColor="#260412"
+        android:pathData="M277,19 L277,45 L261,61 L19,61 L3,45 L7,43 L21,57 L259,57 L273,43 L273,21 Z" />
+
+    <!-- Center Flat Crimson Face -->
+    <path
+        android:fillColor="@color/palete1_clr2"
+        android:pathData="M21,7 L259,7 L273,21 L273,43 L259,57 L21,57 L7,43 L7,21 Z" />
+
+</vector>
