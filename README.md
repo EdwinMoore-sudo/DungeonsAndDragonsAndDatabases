@@ -43,19 +43,6 @@ Users can browse built-in D&D reference entries and step through them one at a t
     </td>
   </tr>
   
-  <tr>
-    <td width="306">
-       <img width="288" height="512" alt="Edit and Live Sync" src="https://github.com/user-attachments/assets/491a5280-8334-4aaa-a6a3-f70f89004fc7" />
-    </td>
-    <td width="306" valign="top">
-      <br>
-      <h3>Edit & Live Sync</h3>
-      <p>
-        Editing an existing custom entry in place and seeing the detail view refresh immediately with back-stack navigation staying in sync.
-      </p>
-    </td>
-  </tr>
-  
 </table>
 
 <div align="left">
@@ -79,13 +66,13 @@ Users can browse built-in D&D reference entries and step through them one at a t
 
   <tr>
     <td width="306">
-      <img width="306" height="544" alt="Second Feature" src="https://github.com/user-attachments/assets/e8a186f3-ed7d-4ae7-9152-edf371300468" />
+       <img width="288" height="512" alt="Edit and Live Sync" src="https://github.com/user-attachments/assets/491a5280-8334-4aaa-a6a3-f70f89004fc7" />
     </td>
     <td width="306" valign="top">
       <br>
-      <h3>Pager & Custom-Only Controls</h3>
+      <h3>Edit & Live Sync</h3>
       <p>
-        Catching missing required names and prompting before saving blank optional fields with a themed Material 3 dialog before finishing the entry.
+        Editing an existing custom entry in place and seeing the detail view refresh immediately with back-stack navigation staying in sync.
       </p>
     </td>
   </tr>
