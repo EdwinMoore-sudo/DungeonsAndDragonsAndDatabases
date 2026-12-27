@@ -14,7 +14,6 @@ Users can browse built-in D&D reference entries and step through them one at a t
 
 ## Features
 - ### Step-by-Step Creation Wizards
-<br>
 
 <div align="center">
 <table>
