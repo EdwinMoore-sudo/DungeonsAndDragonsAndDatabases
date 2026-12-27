@@ -14,15 +14,13 @@ Users can browse built-in D&D reference entries and step through them one at a t
 
 ## Features
 - ### Step-by-Step Creation Wizards
-
 <br>
-  <!-- <img width="306" height="544" alt="2b8afab7-7f5d-4417-ad81-35e103e55f23" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" align="left" hspace="40"/> --!>
 
 <div align="center">
 <table>
   <tr>
     <td width="306">
-      <img width="288" height="512" alt="Item Creation Flow" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" />
+      <img width="288" height="512" alt="Core Creation Flow" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" />
     </td>
     <td width="306" valign="top">
       <br>
@@ -35,7 +33,7 @@ Users can browse built-in D&D reference entries and step through them one at a t
 
   <tr>
     <td width="306">
-      <img width="288" height="512" alt="Second Feature" src="https://github.com/user-attachments/assets/e8a186f3-ed7d-4ae7-9152-edf371300468" />
+      <img width="288" height="512" alt="Validation and Guardrails" src="https://github.com/user-attachments/assets/e8a186f3-ed7d-4ae7-9152-edf371300468" />
     </td>
     <td width="306" valign="top">
       <br>
@@ -48,7 +46,7 @@ Users can browse built-in D&D reference entries and step through them one at a t
   
   <tr>
     <td width="306">
-       <img width="288" height="512" alt="Item Details View" src="https://github.com/user-attachments/assets/491a5280-8334-4aaa-a6a3-f70f89004fc7" />
+       <img width="288" height="512" alt="Edit and Live Sync" src="https://github.com/user-attachments/assets/491a5280-8334-4aaa-a6a3-f70f89004fc7" />
     </td>
     <td width="306" valign="top">
       <br>
@@ -62,4 +60,38 @@ Users can browse built-in D&D reference entries and step through them one at a t
 </table>
 
 <br clear="left"/>
+
+- ### Detail Pager & Inline Editing
+
+<div align="center">
+<table>
+  <tr>
+    <td width="306">
+       <img width="306" height="544" alt="Pager and Custom only Controls" src="https://github.com/user-attachments/assets/7ceba35b-c592-4f22-9260-1ca91bd8d322" />
+   </td>
+    <td width="306" valign="top">
+      <br>
+      <h3>Core Creation Flow</h3>
+      <p>
+        Stepping through the multi-step wizard to create a custom entry (such as the Bottomless Mug of Holding), saving to Room, returning to the library, and viewing entry after its creation.
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="306">
+      <img width="306" height="544" alt="Second Feature" src="https://github.com/user-attachments/assets/e8a186f3-ed7d-4ae7-9152-edf371300468" />
+    </td>
+    <td width="306" valign="top">
+      <br>
+      <h3>Validation & Guardrails</h3>
+      <p>
+        Catching missing required names and prompting before saving blank optional fields with a themed Material 3 dialog before finishing the entry.
+      </p>
+    </td>
+  </tr>
+
+</table>
+
+<br>
 
