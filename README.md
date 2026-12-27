@@ -77,6 +77,18 @@ Users can browse built-in D&D reference entries and step through them one at a t
     </td>
   </tr>
 
+   <tr>
+    <td width="320">
+      <img width="288" height="512" alt="Delete Guardrail" src="https://github.com/user-attachments/assets/1f56054c-1649-4f33-9783-112735d5a187" />
+    </td>
+   <td width="306" valign="top">
+      <br>
+      <h3>Delete Guardrail</h3>
+      <p>
+        Confirming deletion through a themed Material 3 dialog and popping back to the library.
+      </p>
+    </td>
+
 </table>
 
 <br>
