@@ -17,8 +17,9 @@ Users can browse built-in D&D reference entries and step through them one at a t
 
 <br>
   <img width="306" height="544" alt="2b8afab7-7f5d-4417-ad81-35e103e55f23" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" align="left" hspace="20"/>
-    <br>
-    <em>Figure 1: Core Creation Flow</em>
-<br>
 
-Core Creation Flow: Stepping through the multi-step wizard to create a custom entry (such as the Bottomless Mug of Holding), saving to Room, and returning to the library with the bottom navigation highlight synced.
+  Core Creation Flow: Stepping through the multi-step wizard to create a custom entry (such as the Bottomless Mug of Holding), saving to Room, and returning to the library with the bottom navigation highlight synced.
+
+
+<br clear="left"/>
+
