@@ -24,7 +24,6 @@ Users can browse built-in D&D reference entries and step through them one at a t
     <td width="320">
       <img width="306" height="544" alt="Item Creation Flow" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" />
     </td>
-    <td width="40"></td>
     <td width="320" valign="top">
       <br>
       <h4>Core Creation Flow</h4>
@@ -38,7 +37,6 @@ Users can browse built-in D&D reference entries and step through them one at a t
     <td width="320">
       <img width="306" height="544" alt="Second Feature" src="https://github.com/user-attachments/assets/e8a186f3-ed7d-4ae7-9152-edf371300468" />
     </td>
-    <td width="40"></td>
     <td width="320" valign="top">
       <br>
       <h3>Validation & Guardrails</h3>
@@ -52,7 +50,6 @@ Users can browse built-in D&D reference entries and step through them one at a t
     <td width="320">
        <img width="306" height="544" alt="Item Details View" src="https://github.com/user-attachments/assets/491a5280-8334-4aaa-a6a3-f70f89004fc7" />
     </td>
-    <td width="40"></td>
     <td width="320" valign="top">
       <br>
       <h3>Edit & Live Sync</h3>
