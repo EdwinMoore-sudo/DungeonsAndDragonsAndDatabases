@@ -15,3 +15,8 @@ Users can browse built-in D&D reference entries and step through them one at a t
 ## Features
 - ### Step-by-Step Creation Wizards
 
+<br>
+<div align="center">
+<img width="360" height="640" alt="2b8afab7-7f5d-4417-ad81-35e103e55f23" src="https://github.com/user-attachments/assets/d1642a10-1c0d-4295-9808-689f1530be81" />
+</div>
+<br>
