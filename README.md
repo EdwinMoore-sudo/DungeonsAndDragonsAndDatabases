@@ -1,3 +1,4 @@
+<img width="720" height="1280" alt="123a409a-cbf4-4429-917e-6062791318fa" src="https://github.com/user-attachments/assets/491a5280-8334-4aaa-a6a3-f70f89004fc7" />
 # D&D&D - Encyclopedia Android App
 
 ## A local Android reference and homebrew manager for D&D items, spells, and monsters.
@@ -34,6 +35,20 @@ Users can browse built-in D&D reference entries and step through them one at a t
     </td>
   </tr>
 
+  <tr>
+    <td width="320">
+      <img width="306" height="544" alt="Second Feature" src="https://github.com/user-attachments/assets/e8a186f3-ed7d-4ae7-9152-edf371300468" />
+    </td>
+    <td width="40"></td>
+    <td width="320" valign="top">
+      <br>
+      <h3>Validation & Guardrails</h3>
+      <p>
+        Catching missing required names and prompting before saving blank optional fields with a themed Material 3 dialog before finishing the entry.
+      </p>
+    </td>
+  </tr>
+  
   <tr>
     <td width="320">
       <img width="306" height="544" alt="Second Feature" src="https://github.com/user-attachments/assets/e8a186f3-ed7d-4ae7-9152-edf371300468" />
