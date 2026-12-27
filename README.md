@@ -4,9 +4,11 @@
 
 This project was created during Fall 2026 as a semester-long group project for CEN 4360 (Mobile Development), where I served as the project lead. At the start of the semester, our team conducted stakeholder interviews and put together a planning document to define our scope, then designed an ERD and business rules to guide development. While we weren't able to finish every feature in our original scope before the semester ended, I continued working on the app in the following weeks to complete those remaining goals.
 
-Users can browse built-in D&D reference entries and step through them one at a time, or create, edit, and delete their own custom items, spells, and monsters. Guided multi-step forms preserve input across navigation, validate required fields, and immediately sync changes back to the detail views and local Room database.
-
 <div align="center">
 <img width="360" height="640" alt="6a976369-9a52-4e1f-bb52-2be7d4c47a22" src="https://github.com/user-attachments/assets/cd9981d6-a804-4244-8ce3-1fd74cdae2bc" />
 </div>
+
+Users can browse built-in D&D reference entries and step through them one at a time, or create, edit, and delete their own custom items, spells, and monsters. Guided multi-step forms preserve input across navigation, validate required fields, and immediately sync changes back to the detail views and local Room database.
+
+
 
