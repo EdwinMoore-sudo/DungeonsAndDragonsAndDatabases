@@ -153,3 +153,20 @@ Users can browse built-in D&D reference entries and step through them one at a t
 2. Sync Gradle and select an emulator or physical Android device.
 3. Click Run
 
+## UX & Testing Notes
+
+At the end of the semester, our team ran informal user evaluations on an initial build of the app (before edit and delete flows were implemented) to compare how intuitively users could **browse existing entries** versus **create custom homebrew entries**.
+
+While browsing felt straightforward, the original custom-entry GUI caused noticeable friction—testers stalled for anywhere from **10 seconds to nearly a minute** before needing a hint. Before building out editing, I restructured custom creation into a guided **step-by-step wizard** (`NE*Fragment`) with contextual hints to help users less familiar with D&D terminology, plus validation and confirmation dialogs to prevent accidental blanks or deletions.
+
+<div align="center">
+<table>
+  <tr>
+    <td width="306">
+      <img width="275" height="550" alt="UI 1" src="https://github.com/user-attachments/assets/0b935f15-22b8-497f-a7f2-8130df017efd" />
+    </td>
+    <td width="306">
+      <img width="265" height="550" alt="UI 2" src="https://github.com/user-attachments/assets/cbbbfebb-e60b-4cc3-b8d3-55eb8ee1fd76" /> 
+    </td>
+  </tr>
+</table>
